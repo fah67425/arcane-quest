@@ -6,7 +6,7 @@ Welcome to Arcane Quest! Fight monsters, survive battles and earn rewards.
 
 ## Play the Game
 
-**Game Link:** link
+**Game Link:** https://fah67425.github.io/arcane-quest/
 
 ## Features
 
@@ -47,7 +47,7 @@ You can also adjust the text size through the settings menu.
 | Defeat Forest Slime | 20 XP and 10 Gold |
 | Get defeated | No rewards |
 
-**Note:** XP and gold are currently earned but cannot be used yet.
+**Note:** XP and gold are currently earned but cannot be used yet. the continue button in the main menu is in development so it wont work for now.
 
 ## Technologies Used
 
