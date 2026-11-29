@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>arcane quest</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <button id="backbutton">←</button>
+
+        <div id="gamecontainer">
+
+            <div id="mainmenu">
+                <h1>ARCANE QUEST</h1>
+                <p>dear terra reviewer</p>
+                <p>i hope you enjoy my project :)</p>
+
+                <button id="newadv">NEW ADVENTURE</button>
+                <button id="continue">CONTINUE</button>
+                <button id="setting">SETTING</button>
+            </div>
+
+            <div id="adventurescreen">
+                <div id="rmatforest">
+                    <div id="characterselect">
+                        <div class="character">
+                            <h2>warrior</h2>
+                            <p id="warriordesc">HP: 150 <br>MANA: 30 <br>ATTACK: 25 </p>
+                            <button id="chosewarrior">CHOOSE THIS</button>
+                        </div>
+
+                        <div class="character">
+                            <h2>mage</h2>
+                            <p id="magedesc">HP: 80 <br>MANA: 120<br>ATTACK: 35</p>
+                            <button id="chosemage">CHOOSE THIS</button>
+                        </div>
+
+                        <div class="character">
+                            <h2>archer</h2>
+                            <p id="archerdesc">HP: 110 <br>MANA: 60 <br>ATTACK: 30</p>
+                            <button id="chosearcher">CHOOSE THIS</button>
+                        </div>
+                    </div>
+                
+                        <p id="characterresult">your choosen character:</p>
+                        <button id="start" onclick="startadventure()">BEGIN ADVENTURE</button>
+                </div>
+
+                <div id="battlescreen">
+                    <h3 id="playername">warrior | HP</h3>
+                    <h3 id="monstername">forest slime | 80</h3>
+                    <p>press <span class="highlight">ATTACK</span> to attack,press <span class="highlight">Z</span> to defend and press <span class="highlight">R</span> to run</p>
+                    <p id="battlelog">a forest slime has appeared!</p>
+                    <button id="attackbtn" onclick="attackenemy()">ATTACK!</button>
+                </div>
+            
+                <div id="forest">
+                    <h1>WHISPERING FOREST</h1>
+                    <p>you have enter a forest with a lot of enemy such as forest slime</p>
+                    <p id="playerinfo">playerinfo</p>
+                    <button id="explorebtn" onclick="startbattle()">EXPLORE</button>
+                </div>
+            </div>
+            <div id="continuescreen">
+                <p>no saved game yet :(</p>
+            </div>
+
+            <div id="settingscreen">
+                <h1>settings</h1>
+
+                <div class="settingopt">
+                    <label>theme</label>
+                    <select id="bgcolor">
+                        <option value="darkgrey">default</option>
+                        <option value="#202020">dark mode</option>
+                        <option value="orchid">orchid</option>
+                        <option value="darkolivegreen">dark green</option>
+                        <option value="purple">purple</option>
+                        <option value="#fff">light mode</option>
+                    </select>
+                </div>
+
+                <div class="settingopt">
+                    <label>text size</label>
+                    <select id="textsize">
+                        <option value="100%">100%</option>
+                        <option value="110%">110%</option>
+                        <option value="120%">120%</option>
+                        <option value="130%">130%</option>
+                        <option value="140%">140%</option>
+                        <option value="150%">150%</option>
+                        <option value="160%">160%</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="notification">
+                <p id="notificationtext">notification</p>
+            </div>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>

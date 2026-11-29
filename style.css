@@ -1,0 +1,205 @@
+body {
+    background-color: darkgrey;
+    color: black;
+}
+
+#gamecontainer {
+    text-align: center;
+    position: relative;
+    padding-top: 16%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;   
+    gap: 60px;
+}
+
+#gamecontainer h1 {
+    font-size: 3.75rem;
+    flex-basis: 100%;      
+}
+
+#mainmenu p {
+    font-size: 1.25rem;
+}
+
+#gamecontainer button {
+    height: 5rem;
+    width: 7.5rem;
+    box-sizing: border-box;
+    font-size: 0.9375rem;
+    background: lightseagreen;
+    font-weight: bolder;
+    border: 2px solid green;
+    border-radius: 30px;
+    padding: 5px 8px;
+    outline: none;
+}
+
+#gamecontainer button:hover {
+    background: cyan;
+    cursor: pointer;
+}
+
+#adventurescreen {
+    display: none;
+}
+
+#adventurescreen p {
+    font-size: 1.25rem;
+}
+
+#continuescreen {
+    display: none;
+}
+
+#settingscreen {
+    display: none;
+}
+
+#settingscreen label {
+    font-size: 1.25rem;
+    font-family: system-ui;
+    margin-bottom: 5px;
+}
+
+#settingscreen select {
+    padding: 6px 10px;
+    border: none;
+    cursor: alias;
+    border-radius: 14px;
+    background: black;
+    color: white;
+    margin-left: 5px;
+    outline: none;
+}
+
+#battlescreen {
+    display: none;
+    width: 100%;
+    height: 100%;
+    pointer-events: auto;
+}
+
+#playername {
+    background: lightgreen;
+    padding: 8px;
+    border: 2px solid green;
+    border-radius: 16px;
+}
+
+#monstername {
+    background: lightcoral;
+    padding: 8px;
+    border: 2px solid red;
+    border-radius: 16px;
+}
+
+#backbutton {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: 50px;
+    height: 30px;
+    background: black;
+    color: yellow;
+    font-weight: bolder;
+    font-size: 25px;
+    border-radius: 15px;
+    border: none;
+    font-weight: bolder;
+    z-index: 1000;
+    display: block;
+}
+
+#backbutton:hover {
+    cursor: pointer;
+}
+
+#characterselect {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+
+#characterresult {
+    margin-top: 70px;
+    font-weight: bold;
+}
+
+#notification {
+    width: 250px;
+    height: 70px;
+    border-radius: 25px;
+    background: black;
+    color: white;
+    border: 3px solid blue;
+    position: fixed;
+    bottom: 50px;
+    right: 30px;
+    display: none;
+    font-family: Arial;
+}
+
+#notificationtext {
+    font-size: 1.125rem;
+}
+
+#forest {
+    width: 100%;
+    height: 100%;
+    display: none;
+    background-image: url('.vscode/forest.png');
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+}
+
+#forest h1,#forest p {
+    background: lightgreen;
+    padding: 4px 8px;
+}
+
+.settingopt {
+    display: flex;
+    margin-bottom: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+#settingscreen select {
+    font-size: 1rem;
+}
+
+#gamecontainer h2 {
+    font-size: 1.5rem; 
+}
+
+#gamecontainer h3 {
+    font-size: 1.17rem; 
+}
+
+#gamecontainer button:disabled {
+    cursor: not-allowed;
+    background: grey;
+}
+
+.highlight {
+    font-weight: bolder;
+    color: brown;
+    font-family: system-ui;
+}
+
+#battlelog {
+    font-weight: bold;
+    font-family: system-ui;
+}
